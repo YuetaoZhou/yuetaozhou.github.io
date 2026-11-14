@@ -5,6 +5,6 @@ _build/
 # make sure Labs aren't included
 Lab*.ipynb
 lab*.ipynb
-project 1
+computing-in-context
 # MyST build outputs
 _build
